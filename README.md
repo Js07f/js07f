@@ -1,51 +1,59 @@
-# 👋 Olá, eu sou Josue!
+# Olá, eu sou Josué
 
-## 🚀 Sobre mim
-Sou apaixonado por tecnologia, programação e desenvolvimento de games.  
-Tenho experiência em estruturar prompts de código com IA e transformar ideias em soluções práticas.  
-Meu foco atual é evoluir como programador e criar projetos que unam criatividade e utilidade.
+Desenvolvedor em formação, interessado em construir soluções úteis com **software, automação e inteligência artificial**.
 
----
-
-## 🛠️ Habilidades
-- **Programação:** node.js, JavaScript
-- **Game Engines:** GameMaker, Godot  
-- **Prompt Engineering:** estruturar ideias em prompts para gerar código eficiente  
-- **Soft Skills:** escuta ativa, prestatividade, conciliação de ideias  
+Gosto de transformar problemas e ideias em projetos funcionais, explorar integrações entre sistemas e aprender colocando a mão no código.
 
 ---
 
-## 📂 Projetos Reais
-Aqui estão alguns dos meus projetos publicados no GitHub:
+## Sobre mim
 
-- 🎮 **[simulador-de-entrevistas](https://github.com/Js07f/simulador-de-entrevistas)**  
-  Simulador para treinar entrevistas, útil para prática de perguntas e respostas direto do copilot, parte de um laboratório da DIO
+- Estudando desenvolvimento de software e aprimorando minha base em programação.
+- Explorando aplicações web, APIs e automações.
+- Interessado em inteligência artificial aplicada a ferramentas e fluxos de trabalho.
+- Aprendendo continuamente por meio de projetos próprios e desafios práticos.
 
-- 🗺️ **[roadmaps](https://github.com/Js07f/roadmaps)**  
-  Mapas de estudo e aprendizado em tecnologia e programação direto do copilot, parte de um laboratório da DIO.
+## Tecnologias e ferramentas
 
-- 💰 **[dio-lab-agente-financas](https://github.com/Js07f/dio-lab-agente-financas)**  
-  Projeto voltado para finanças, parte de um laboratório da DIO.
+**Desenvolvimento**
+- JavaScript
+- Node.js
+- HTML e CSS
+- APIs REST
 
-- 🕹️ **[desafio-classes-jogo](https://github.com/Js07f/desafio-classes-jogo)**  
-  Exercício de programação com classes voltado para lógica de jogos.
+**Também explorando**
+- React e TypeScript
+- MySQL e Supabase
+- Integrações com IA
+- Automação e ferramentas de desenvolvimento
 
-- 🌐 **[hub-site](https://github.com/Js07f/hub-site)**  
-  Site simples para centralizar informações e projetos.
+**Ferramentas**
+- Git e GitHub
+- VS Code
+- Bambu Studio
 
-- ⚔️ **[calculadora-partidas-rankeadas](https://github.com/Js07f/calculadora-partidas-rankeadas)**  
-  Calculadora para partidas ranqueadas em jogos, com lógica de pontuação.
+## Projetos em destaque
 
-- 🦸 **[classificador-nivel-heroi](https://github.com/Js07f/classificador-nivel-heroi)**  
-  Script que classifica o nível de heróis com base em atributos.
+| Projeto | Descrição |
+| --- | --- |
+| [Pocket Command Orbit](https://github.com/Js07f/pocket-command-orbit) | Interface planejada para centralizar comandos, automações e o controle de dispositivos. |
+| [JS Print Marketplace](https://github.com/Js07f/joyprint-dash) | Estrutura de marketplace para produtos impressos em 3D, com área pública e painel administrativo. |
+| [API de Redações](https://github.com/Js07f/api-redacoes) | API com Node.js, Express, MySQL e autenticação JWT para gerenciamento de notas. |
+| [Hub Site](https://github.com/Js07f/hub-site) | Página web para reunir atalhos e links, com persistência no navegador. |
+| [Classificador de Heróis](https://github.com/Js07f/classificador-nivel-heroi) | Aplicação de terminal em Node.js que classifica personagens conforme a experiência. |
+| [Desafio de Classes de Jogo](https://github.com/Js07f/desafio-classes-jogo) | Exercício prático de orientação a objetos em JavaScript, com uma batalha entre herói e monstro. |
+| [Agente de Finanças](https://github.com/Js07f/dio-lab-agente-financas) | Projeto conceitual de aplicativo financeiro com interação em linguagem natural e IA. |
 
-- 📢 **[caixa-reclamacoes-turma](https://github.com/Js07f/caixa-reclamacoes-turma)**  
-  Sistema simples para registrar reclamações em turma/grupo.
+## Atualmente
 
-- 📝 **[api-redacoes](https://github.com/Js07f/api-redacoes)**  
-  API para gerenciar redações, com endpoints básicos.
+- Evoluindo meus conhecimentos em JavaScript e Node.js.
+- Desenvolvendo projetos que conectam aplicações, automação e IA.
+- Construindo um portfólio com foco em soluções práticas.
+
+## Contato
+
+- GitHub: [@Js07f](https://github.com/Js07f)
 
 ---
 
-## 📫 Contato
-- Email: *josueevengelista123@gmail.com* 
+<sub>Em constante aprendizado. Construindo, testando e evoluindo um projeto de cada vez.</sub>
