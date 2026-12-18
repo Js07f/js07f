@@ -23,11 +23,6 @@ Projeto de marketplace para produtos impressos em 3D, com área pública para cl
 
 **Stack:** TypeScript, React, TanStack, Supabase e Tailwind CSS.
 
-### [API de Redações](https://github.com/Js07f/api-redacoes)
-API back-end para gerenciamento de notas de redações, com rotas de usuários, autenticação e operações CRUD protegidas por JWT.
-
-**Stack:** Node.js, Express, MySQL, Sequelize e JWT.
-
 ### [Calculadora de Emissão de CO₂](https://github.com/Js07f/Calculadora-de-Emiss-o-de-CO-)
 Aplicação web que estima emissões de CO₂ por rota e meio de transporte e compara os resultados entre diferentes opções. Desenvolvida sem frameworks, usando JavaScript no navegador.
 
