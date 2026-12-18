@@ -1,59 +1,48 @@
 # Olá, eu sou Josué
 
-Desenvolvedor em formação, interessado em construir soluções úteis com **software, automação e inteligência artificial**.
+Desenvolvedor em formação, com foco em desenvolvimento web, APIs, automação e inteligência artificial.
 
-Gosto de transformar problemas e ideias em projetos funcionais, explorar integrações entre sistemas e aprender colocando a mão no código.
+Gosto de aprender construindo projetos práticos e explorando como diferentes sistemas podem trabalhar juntos.
 
----
+## Tecnologias
 
-## Sobre mim
-
-- Estudando desenvolvimento de software e aprimorando minha base em programação.
-- Explorando aplicações web, APIs e automações.
-- Interessado em inteligência artificial aplicada a ferramentas e fluxos de trabalho.
-- Aprendendo continuamente por meio de projetos próprios e desafios práticos.
-
-## Tecnologias e ferramentas
-
-**Desenvolvimento**
-- JavaScript
-- Node.js
-- HTML e CSS
-- APIs REST
-
-**Também explorando**
-- React e TypeScript
-- MySQL e Supabase
-- Integrações com IA
-- Automação e ferramentas de desenvolvimento
-
-**Ferramentas**
-- Git e GitHub
-- VS Code
-- Bambu Studio
+- **Linguagens:** JavaScript, TypeScript, HTML e CSS
+- **Back-end:** Node.js, Express e APIs REST
+- **Dados e serviços:** MySQL, Supabase
+- **Ferramentas:** Git, GitHub, VS Code e Bambu Studio
 
 ## Projetos em destaque
 
-| Projeto | Descrição |
-| --- | --- |
-| [Pocket Command Orbit](https://github.com/Js07f/pocket-command-orbit) | Interface planejada para centralizar comandos, automações e o controle de dispositivos. |
-| [JS Print Marketplace](https://github.com/Js07f/joyprint-dash) | Estrutura de marketplace para produtos impressos em 3D, com área pública e painel administrativo. |
-| [API de Redações](https://github.com/Js07f/api-redacoes) | API com Node.js, Express, MySQL e autenticação JWT para gerenciamento de notas. |
-| [Hub Site](https://github.com/Js07f/hub-site) | Página web para reunir atalhos e links, com persistência no navegador. |
-| [Classificador de Heróis](https://github.com/Js07f/classificador-nivel-heroi) | Aplicação de terminal em Node.js que classifica personagens conforme a experiência. |
-| [Desafio de Classes de Jogo](https://github.com/Js07f/desafio-classes-jogo) | Exercício prático de orientação a objetos em JavaScript, com uma batalha entre herói e monstro. |
-| [Agente de Finanças](https://github.com/Js07f/dio-lab-agente-financas) | Projeto conceitual de aplicativo financeiro com interação em linguagem natural e IA. |
+### [Pocket Command Orbit](https://github.com/Js07f/pocket-command-orbit)
+Painel web em desenvolvimento para centralizar ferramentas, automações e futuras integrações com dispositivos Android e impressora 3D. O repositório contém interface, autenticação, rotas protegidas e testes de roteamento. A integração real com os dispositivos ainda é uma etapa futura.
+
+**Stack:** TypeScript, React, TanStack, Vite e Supabase.
+
+### [JS Print Marketplace](https://github.com/Js07f/joyprint-dash)
+Projeto de marketplace para produtos impressos em 3D, com área pública para clientes e painel administrativo para gerenciar produtos e categorias. Estrutura preparada para autenticação e serviços Supabase.
+
+**Stack:** TypeScript, React, TanStack, Supabase e Tailwind CSS.
+
+### [API de Redações](https://github.com/Js07f/api-redacoes)
+API back-end para gerenciamento de notas de redações, com rotas de usuários, autenticação e operações CRUD protegidas por JWT.
+
+**Stack:** Node.js, Express, MySQL, Sequelize e JWT.
+
+### [Calculadora de Emissão de CO₂](https://github.com/Js07f/Calculadora-de-Emiss-o-de-CO-)
+Aplicação web que estima emissões de CO₂ por rota e meio de transporte e compara os resultados entre diferentes opções. Desenvolvida sem frameworks, usando JavaScript no navegador.
+
+**Stack:** HTML, CSS e JavaScript.
 
 ## Atualmente
 
-- Evoluindo meus conhecimentos em JavaScript e Node.js.
-- Desenvolvendo projetos que conectam aplicações, automação e IA.
-- Construindo um portfólio com foco em soluções práticas.
+- Aprofundando conhecimentos em JavaScript, TypeScript e Node.js.
+- Desenvolvendo aplicações web e APIs.
+- Estudando automação e integração de sistemas com IA.
 
 ## Contato
 
-- GitHub: [@Js07f](https://github.com/Js07f)
+- [GitHub](https://github.com/Js07f)
 
 ---
 
-<sub>Em constante aprendizado. Construindo, testando e evoluindo um projeto de cada vez.</sub>
+<sub>Em constante aprendizado, com foco em projetos práticos e evolução contínua.</sub>
